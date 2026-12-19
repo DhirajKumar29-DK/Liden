@@ -74,3 +74,27 @@ body, body.hidden {
   font-size: 14px;
   opacity: 0.7;
 }
+
+/* Prevent portfolio card captions from overlapping images on mobile/tablet */
+@media only screen and (max-width: 1024px) {
+  .showcase-portfolio .slide-caption {
+    top: calc(100% + 10px) !important;
+    height: auto !important;
+    align-items: flex-start !important;
+    gap: 12px;
+  }
+
+  .showcase-portfolio.expand-grid .clapat-item {
+    margin-bottom: 85px !important;
+  }
+
+  .showcase-portfolio .slide-caption .slide-title {
+    font-size: 18px !important;
+    line-height: 24px !important;
+  }
+
+  .showcase-portfolio .slide-caption .slide-cat {
+    line-height: 24px !important;
+    white-space: nowrap;
+  }
+}

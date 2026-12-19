@@ -67,7 +67,7 @@ export default function Home() {
                         <span>Services</span>
                       </div>
                       <div className="slide-cat">
-                        <span>Our Digital Marketing Services</span>
+                        <span>Services</span>
                       </div>
                     </div>
                   </div>
