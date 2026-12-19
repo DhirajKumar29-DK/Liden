@@ -2,8 +2,68 @@
 Function Contact Formular
 ---------------------------------------------------*/	
 		
-	function ContactForm() {	
-		// Form submission is handled by React onSubmit in src/app/contact/page.tsx
+	function ContactForm() {
+		var $form = jQuery('#contactform');
+		if (!$form.length || $form.attr('data-react-bound') === '1') {
+			return false;
+		}
+
+		$form.off('submit.liden').on('submit.liden', function(e) {
+			e.preventDefault();
+			var name = jQuery('#name').val() ? String(jQuery('#name').val()).trim() : '';
+			var email = jQuery('#email').val() ? String(jQuery('#email').val()).trim() : '';
+			var comments = jQuery('#comments').val() ? String(jQuery('#comments').val()).trim() : '';
+			var verify = jQuery('#verify').val() ? String(jQuery('#verify').val()).trim() : '';
+			var $submitBtn = jQuery('#submit');
+
+			var showStatus = function(msg) {
+				var $msg = jQuery('#message');
+				if (!$msg.length) {
+					$msg = jQuery('<div id="message" style="color:#ffba00;margin-bottom:20px;font-size:16px;"></div>');
+					$form.before($msg);
+				}
+				$msg.text(msg);
+			};
+
+			if (verify !== '4') {
+				showStatus('Captcha validation failed! (1 + 3 = 4)');
+				return;
+			}
+
+			$submitBtn.prop('disabled', true).text('Sending Message...');
+			showStatus('Sending message...');
+
+			fetch('/api/contact', {
+				method: 'POST',
+				headers: { 'Content-Type': 'application/json' },
+				body: JSON.stringify({ name: name, email: email, comments: comments })
+			})
+			.then(function(res) { return res.json().then(function(data) { return { ok: res.ok, data: data }; }); })
+			.then(function(result) {
+				if (result.ok && result.data && result.data.success) {
+					showStatus(result.data.message || 'Thank you! Your message has been sent successfully.');
+					$form[0].reset();
+				} else {
+					showStatus((result.data && result.data.message) || 'Failed to send message. Please try again.');
+				}
+			})
+			.catch(function() {
+				showStatus('An error occurred while sending your message.');
+			})
+			.finally(function() {
+				$submitBtn.prop('disabled', false).text('Send Mail');
+			});
+		});
+
+		jQuery('#copy-email').off('click.liden').on('click.liden', function() {
+			if (navigator.clipboard) {
+				navigator.clipboard.writeText('contact@liden.in');
+			}
+			var $span = jQuery(this).find('span');
+			$span.text('Copied');
+			setTimeout(function() { $span.text('contact@liden.in'); }, 2000);
+		});
+
 		return false;
 	}//End ContactForm	
 
@@ -15,7 +75,7 @@ Function Contact Map
 	window.gm_authFailure = function() {
 		var mapCanvas = document.getElementById("map_canvas");
 		if (mapCanvas && !mapCanvas.querySelector('iframe')) {
-			mapCanvas.innerHTML = '<iframe width="100%" height="100%" frameborder="0" style="border:0; width:100%; height:100%; min-height:500px; filter: grayscale(100%) invert(92%) contrast(120%);" src="https://maps.google.com/maps?q=35%20M%20Str%2C%20New%20York%2C%20USA&t=&z=14&ie=UTF8&iwloc=&output=embed" allowfullscreen></iframe>';
+			mapCanvas.innerHTML = '<iframe width="100%" height="100%" frameborder="0" style="border:0; width:100%; height:100%; min-height:500px; filter: grayscale(100%) invert(92%) contrast(120%);" src="https://maps.google.com/maps?q=India&t=&z=5&ie=UTF8&iwloc=&output=embed" allowfullscreen></iframe>';
 		}
 	};
 

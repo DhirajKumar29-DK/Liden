@@ -20,7 +20,7 @@ export async function POST(request: Request) {
       from: `"${name}" <${gmailUser}>`,
       to: gmailUser,
       replyTo: email,
-      subject: `New Portfolio Inquiry from ${name}`,
+      subject: `New Liden Inquiry from ${name}`,
       text: `Name: ${name}\nEmail: ${email}\n\nMessage:\n${comments}`,
       html: `
         <h3>New Contact Form Submission</h3>

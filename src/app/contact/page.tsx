@@ -13,6 +13,10 @@ export default function ContactPage() {
   const [statusMsg, setStatusMsg] = useState("");
 
   useEffect(() => {
+    const formEl = document.getElementById("contactform");
+    if (formEl) {
+      formEl.setAttribute("data-react-bound", "1");
+    }
     // Initialize contact map if script is loaded
     const win = window as unknown as { ContactMap?: () => void };
     if (typeof window !== "undefined" && win.ContactMap) {
@@ -154,7 +158,7 @@ export default function ContactPage() {
                     </div>
                   )}
 
-                  <form action="javascript:void(0);" onSubmit={handleSubmit} name="contactform" id="contactform">
+                  <form onSubmit={handleSubmit} name="contactform" id="contactform">
                     <div className="name-box">
                       <input
                         name="name"
@@ -221,7 +225,6 @@ export default function ContactPage() {
                         <div className="clapat-button">
                           <button
                             type="submit"
-                            onClick={handleSubmit}
                             className="send_message"
                             id="submit"
                             disabled={isSubmitting}
