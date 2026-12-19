@@ -1930,7 +1930,7 @@ Primary use:	Showcase Portfolio
 		}
 		
 		.classic-menu .flexnav li a span:after {
-			content:",";			
+			content:"";			
 		}
 		
 		.classic-menu .flexnav li:last-child a span:after {
