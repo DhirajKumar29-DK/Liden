@@ -1176,7 +1176,7 @@ Function Scroll Effects
 							return "top +=" + startPin;
 						},
 						end: function() {
-							const durationHeight = teamMembers.offsetHeight - window.innerHeight;
+							const durationHeight = Math.max(teamMembers.offsetHeight - window.innerHeight, 250);
 							return "+=" + durationHeight;
 						},
 					},
@@ -2076,38 +2076,14 @@ Function Scroll Effects
 				left: 2
 			});
 		
-			// Adăugăm prima imagine imediat la prima intrare
-			$("#ball").append('<img class="eyes-icon" src="images/eyes.png" style="transform:scale(0.75);">');
+			$("#ball").find('img').remove();
+			$("#ball").append('<img class="eyes-icon" src="/images/liden/cursor-liden-emblem.webp" alt="Liden" style="transform:scale(0.8);display:block;margin:0 auto;">');
 		
-			// Funcție pentru schimbarea imaginilor între cele trei
-			let imageIndex = 0;
-			const images = [
-				'<img class="eyes-icon" src="images/eyes1.png" style="transform:scale(0.75);">',
-				'<img class="eyes-icon" src="images/eyes.png" style="transform:scale(0.75);">'  // A treia imagine
-			];
-		
-			function switchImage() {
-				const ball = $("#ball");
-				ball.find('img').remove(); // Eliminăm imaginea curentă
-		
-				// Adăugăm următoarea imagine din array
-				ball.append(images[imageIndex]);
-		
-				// Incrementăm indexul și resetăm la începutul array-ului dacă e cazul
-				imageIndex = (imageIndex + 1) % images.length;
-			}
-		
-			// Setăm intervalul pentru schimbarea imaginii la fiecare 3 secunde
-			const imageInterval = setInterval(switchImage, 1000);
-		
-			// Oprim schimbarea icoanelor când mouse-ul părăsește zona
-			$("#hero #hero-caption .inner").mouseleave(function() {
-			   
+			$(this).one("mouseleave", function() {
 				gsap.to('#ball', {duration: 0.3, borderWidth: '4px', scale:0.5, borderColor:'#999999', backgroundColor:'transparent'});
 				gsap.to('#ball-loader', {duration: 0.3, borderWidth: '4px', top: 0, left: 0});
 				$("#ball").removeClass("with-icon color-cursor");
 				$("#ball").find('img').remove();
-				 clearInterval(imageInterval); // Oprim intervalul
 			});
 		});
 		
@@ -2129,12 +2105,6 @@ Function First Load
 ---------------------------------------------------*/	
 	
 	window.FirstLoad = function() {
-		
-		$(window).on('popstate', function() {
-			location.reload(true);
-		});
-		
-		
 		if (isMobile()) {
 			if ($('a.header-button').length) {
 				var url = $('a.header-button').attr('href');

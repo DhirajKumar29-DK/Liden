@@ -38,3 +38,39 @@ body, body.hidden {
   visibility: visible !important;
   transform: none !important;
 }
+
+/* Blog alternating row alignment */
+.blog-zig-zag-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 4%;
+}
+
+.blog-zig-zag-row > .one_half,
+.blog-zig-zag-row > .one_half.last {
+  float: none !important;
+  margin-right: 0 !important;
+}
+
+@media only screen and (max-width: 767px) {
+  .blog-zig-zag-row {
+    flex-direction: column;
+    align-items: stretch;
+  }
+}
+
+/* Keep staggered Core Team captions stacked cleanly inside 20% column width */
+.team-member-caption {
+  flex-direction: column;
+  gap: 2px;
+}
+
+.team-member-caption span:first-child {
+  font-weight: 500;
+}
+
+.team-member-caption span:last-child {
+  font-size: 14px;
+  opacity: 0.7;
+}

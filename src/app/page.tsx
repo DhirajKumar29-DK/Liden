@@ -9,11 +9,11 @@ export default function Home() {
           <div id="hero-caption" className="content-full-width parallax-scroll-caption text-align-center hero-full-caption landing-page-title">
             <div className="inner">
               <h1 className="hero-title caption-timeline">
-                <span>Nanotech</span>
+                <span>Liden</span>
               </h1>
 
               <div className="hero-subtitle caption-timeline onload-shuffle">
-                <span>Bringing brands to life</span> <span>through creative web solutions</span>
+                <span>Building brands powered by</span> <span>meaningful digital marketing</span>
               </div>
             </div>
           </div>
@@ -31,7 +31,9 @@ export default function Home() {
               </div>
             </div>
             <div className="hero-footer-right">
-              <span>Featured Projects</span>
+              <Link className="ajax-link link" data-type="page-transition" href="/about">
+                <span>More About Us</span>
+              </Link>
             </div>
           </div>
         </div>
@@ -47,73 +49,73 @@ export default function Home() {
             <div id="itemsWrapper" className="webgl-fitthumbs fx-one">
               {/* ClaPat Portfolio Grid */}
               <div className="showcase-portfolio expand-grid filp-grid">
-                {/* Project 01 */}
+                {/* Card 01 - Digital Marketing Services */}
                 <div className="clapat-item not-expanded">
                   <div className="slide-inner trigger-item" data-centerline="OPEN">
                     <div className="img-mask pixels-cover">
-                      <Link className="slide-link" data-type="page-transition" href="/project/bobs-specials"></Link>
+                      <Link className="slide-link" data-type="page-transition" href="/services"></Link>
                       <div className="section-image trigger-item-link">
-                        <img src="/images/01hero.jpg" className="item-image grid__item-img" alt="Bob's Specials" />
+                        <img src="/images/liden/services-digital-wings.webp" className="item-image grid__item-img" alt="Digital Marketing Services" />
                       </div>
-                      <img src="/images/01hero.jpg" className="grid__item-img grid__item-img--large" alt="Bob's Specials" />
+                      <img src="/images/liden/services-digital-wings.webp" className="grid__item-img grid__item-img--large" alt="Digital Marketing Services" />
                     </div>
                     <div className="slide-caption trigger-item-link-secondary">
                       <div className="slide-title">
-                        <span>Bob's Specials</span>
+                        <span>Digital Marketing Services</span>
                       </div>
                       <div className="slide-date">
-                        <span>2024</span>
+                        <span>Services</span>
                       </div>
                       <div className="slide-cat">
-                        <span>Branding</span>
+                        <span>Our Digital Marketing Services</span>
                       </div>
                     </div>
                   </div>
                 </div>
 
-                {/* Project 02 */}
+                {/* Card 02 - About Us */}
                 <div className="clapat-item expanded">
                   <div className="slide-inner trigger-item" data-centerline="OPEN">
                     <div className="img-mask pixels-cover">
-                      <Link className="slide-link" data-type="page-transition" href="/project/this-is-willo"></Link>
+                      <Link className="slide-link" data-type="page-transition" href="/about"></Link>
                       <div className="section-image trigger-item-link">
-                        <img src="/images/02hero.jpg" className="item-image grid__item-img" alt="This is Willo" />
+                        <img src="/images/liden/home-about-liden.webp" className="item-image grid__item-img" alt="About Us" />
                       </div>
-                      <img src="/images/02hero.jpg" className="grid__item-img grid__item-img--large" alt="This is Willo" />
+                      <img src="/images/liden/home-about-liden.webp" className="grid__item-img grid__item-img--large" alt="About Us" />
                     </div>
                     <div className="slide-caption trigger-item-link-secondary">
                       <div className="slide-title">
-                        <span>This is Willo</span>
+                        <span>About Us</span>
                       </div>
                       <div className="slide-date">
-                        <span>2024</span>
+                        <span>Liden</span>
                       </div>
                       <div className="slide-cat">
-                        <span>Web Design</span>
+                        <span>About Us</span>
                       </div>
                     </div>
                   </div>
                 </div>
 
-                {/* Project 03 */}
+                {/* Card 03 - Wedding Projects */}
                 <div className="clapat-item not-expanded">
                   <div className="slide-inner trigger-item" data-centerline="OPEN">
                     <div className="img-mask pixels-cover">
-                      <Link className="slide-link" data-type="page-transition" href="/project/the-infin"></Link>
+                      <Link className="slide-link" data-type="page-transition" href="/services/wedding-projects"></Link>
                       <div className="section-image trigger-item-link">
-                        <img src="/images/03hero.jpg" className="item-image grid__item-img" alt="The Infin" />
+                        <img src="/images/03hero.jpg" className="item-image grid__item-img" alt="Wedding Projects" />
                       </div>
-                      <img src="/images/03hero.jpg" className="grid__item-img grid__item-img--large" alt="The Infin" />
+                      <img src="/images/03hero.jpg" className="grid__item-img grid__item-img--large" alt="Wedding Projects" />
                     </div>
                     <div className="slide-caption trigger-item-link-secondary">
                       <div className="slide-title">
-                        <span>The Infin</span>
+                        <span>Wedding Projects</span>
                       </div>
                       <div className="slide-date">
-                        <span>2024</span>
+                        <span>#TheWeddingProjectByLiden</span>
                       </div>
                       <div className="slide-cat">
-                        <span>Photography</span>
+                        <span>Services</span>
                       </div>
                     </div>
                   </div>
@@ -121,145 +123,19 @@ export default function Home() {
               </div>
               {/* /ClaPat Portfolio Grid */}
 
-              {/* Row - Scaling Images */}
-              <div className="content-row full row_padding_top row_padding_left row_padding_right light-section fadeout-element" data-bgcolor="transparent">
-                <h1 className="text-align-center">
-                  We help businesses <span className="has-scale-image hide-ball" data-img="/images/client-01.png" data-bgcolor="#000"></span> to innovate and{" "}
-                  <span className="has-scale-image hide-ball" data-img="/images/client-02.png" data-bgcolor="#000"></span> remain highly relevant to their customers by developing{" "}
-                  <span className="has-scale-image hide-ball" data-img="/images/client-03.png" data-bgcolor="#000"></span> edge digital products
-                </h1>
-              </div>
-              {/* /Row */}
-
-              {/* Row - The Challenge */}
-              <div className="content-row light-section row_padding_bottom" data-bgcolor="#ebebeb">
-                <hr />
-                <hr />
-                <div className="one_half"></div>
-                <div className="one_half last">
-                  <p className="bigger has-shuffle">The Challenge</p>
-                  <p className="has-opacity" data-delay="0">
-                    There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration
-                  </p>
-                  <div className="button-wrap right button-link has-animation">
-                    <div className="icon-wrap parallax-wrap">
-                      <div className="button-icon parallax-element">
-                        <i className="fa-solid fa-arrow-right"></i>
-                      </div>
-                    </div>
-                    <Link className="ajax-link" data-type="page-transition" href="/about">
-                      <div className="button-text sticky right">
-                        <span data-hover="About Us">About Us</span>
-                      </div>
-                    </Link>
-                  </div>
-                </div>
-              </div>
-              {/* /Row */}
-
-              {/* Row - Projects List */}
-              <div className="content-row full text-align-center dark-section" data-bgcolor="#ebebeb">
-                <div className="projects-list-wrapper invert-header-color">
-                  <ul className="projects-list-captions">
-                    <li data-centerline="OPEN">
-                      <Link className="list-link" data-type="page-transition" href="/project/the-invincibles"></Link>
-                      <span>The Invincibles</span>
-                    </li>
-                    <li data-centerline="OPEN">
-                      <Link className="list-link" data-type="page-transition" href="/project/provenance"></Link>
-                      <span>Provenance</span>
-                    </li>
-                    <li data-centerline="OPEN">
-                      <Link className="list-link" data-type="page-transition" href="/project/unbreak"></Link>
-                      <span>Unbreak</span>
-                    </li>
-                    <li data-centerline="OPEN">
-                      <Link className="list-link" data-type="page-transition" href="/project/kouch-dominion"></Link>
-                      <span>Kouch Dominion</span>
-                    </li>
-                    <li data-centerline="OPEN">
-                      <Link className="list-link" data-type="page-transition" href="/project/vx-lab"></Link>
-                      <span>VX Lab</span>
-                    </li>
-                    <li data-centerline="OPEN">
-                      <Link className="list-link" data-type="page-transition" href="/project/mimco-blue"></Link>
-                      <span>Mimco Blue</span>
-                    </li>
-                  </ul>
-
-                  <ul className="projects-list-images">
-                    <li className="trigger-item">
-                      <div className="img-mask">
-                        <div className="section-image trigger-item-link">
-                          <img src="/images/04hero.jpg" className="item-image grid__item-img" alt="The Invincibles" />
-                          <div className="hero-video-wrapper">
-                            <video loop muted className="bgvid">
-                              <source src="/images/04hero.mp4" type="video/mp4" />
-                            </video>
-                          </div>
-                        </div>
-                        <img src="/images/04hero.jpg" className="grid__item-img grid__item-img--large" alt="The Invincibles" />
-                      </div>
-                    </li>
-                    <li className="trigger-item">
-                      <div className="img-mask">
-                        <div className="section-image trigger-item-link">
-                          <img src="/images/05hero.jpg" className="item-image grid__item-img" alt="Provenance" />
-                        </div>
-                        <img src="/images/05hero.jpg" className="grid__item-img grid__item-img--large" alt="Provenance" />
-                      </div>
-                    </li>
-                    <li className="trigger-item">
-                      <div className="img-mask">
-                        <div className="section-image trigger-item-link">
-                          <img src="/images/06hero.jpg" className="item-image grid__item-img" alt="Unbreak" />
-                        </div>
-                        <img src="/images/06hero.jpg" className="grid__item-img grid__item-img--large" alt="Unbreak" />
-                      </div>
-                    </li>
-                    <li className="trigger-item">
-                      <div className="img-mask">
-                        <div className="section-image trigger-item-link">
-                          <img src="/images/07hero.jpg" className="item-image grid__item-img" alt="Kouch Dominion" />
-                        </div>
-                        <img src="/images/07hero.jpg" className="grid__item-img grid__item-img--large" alt="Kouch Dominion" />
-                      </div>
-                    </li>
-                    <li className="trigger-item">
-                      <div className="img-mask">
-                        <div className="section-image trigger-item-link">
-                          <img src="/images/08hero.jpg" className="item-image grid__item-img" alt="VX Lab" />
-                        </div>
-                        <img src="/images/08hero.jpg" className="grid__item-img grid__item-img--large" alt="VX Lab" />
-                      </div>
-                    </li>
-                    <li className="trigger-item">
-                      <div className="img-mask">
-                        <div className="section-image trigger-item-link">
-                          <img src="/images/09hero.jpg" className="item-image grid__item-img" alt="Mimco Blue" />
-                        </div>
-                        <img src="/images/09hero.jpg" className="grid__item-img grid__item-img--large" alt="Mimco Blue" />
-                      </div>
-                    </li>
-                    <li className="pixels-cover"></li>
-                  </ul>
-                </div>
-              </div>
-              {/* /Row */}
-
-              {/* Row - Continue Exploring */}
+              {/* Row - Explore Blogs / Services CTA */}
               <div className="content-row small text-align-center light-section" data-bgcolor="#ebebeb">
                 <hr />
                 <hr />
                 <hr />
-                <p className="bigger has-shuffle no-margins">Continue Exploring Our Work</p>
+                <p className="bigger has-shuffle no-margins">Just our thoughts, the things we notice and the stories we feel like sharing!</p>
                 <hr />
                 <div className="button-box has-animation" data-delay="100">
                   <div className="clapat-button-wrap parallax-wrap hide-ball">
                     <div className="clapat-button parallax-element">
                       <div className="button-border rounded parallax-element-second">
-                        <Link className="ajax-link" data-type="page-transition" href="/portfolio">
-                          <span data-hover="All Projects">All Projects</span>
+                        <Link className="ajax-link" data-type="page-transition" href="/blogs">
+                          <span data-hover="Read Blogs">Read Blogs</span>
                         </Link>
                       </div>
                     </div>
@@ -280,11 +156,11 @@ export default function Home() {
               <div className="inner">
                 <Link className="next-ajax-link-page" data-type="page-transition" data-centerline="GO TO" href="/about">
                   <div className="next-hero-title caption-timeline">
-                    <span>Creative</span> <span>Design Agency</span>
+                    <span>About</span> <span>Liden</span>
                   </div>
                 </Link>
                 <div className="next-hero-subtitle caption-timeline">
-                  <span>We are passionate about</span> <span>creating memorable experience</span>
+                  <span>The work is only half the story.</span> <span>Come, meet the other half.</span>
                 </div>
               </div>
             </div>

@@ -1174,6 +1174,42 @@ Function Lazy Load
 				
 				gsap.to($(".hero-footer-left, .hero-footer-right"), {duration: 0.7, y:0, opacity:1, stagger:0.2, delay:0.5, ease:Power2.easeOut});
 				
+			} else {
+
+				gsap.set($("#hero-bg-image"), {scale:1.05, opacity:0});
+				gsap.to($("#hero-bg-image"), {duration: 0.8, scale:1, opacity:1, delay:0.2, ease:Power2.easeOut});
+
+				gsap.utils.toArray('.hero-pixels-cover').forEach((pixelWrapper) => {
+					const pixelAnimation = pixelWrapper.querySelectorAll(".pixel");
+					gsap.to(pixelAnimation, {
+						duration: 0.2,
+						opacity: 0,
+						delay: function() {
+							return gsap.utils.random(0.2, 0.7);
+						},
+						ease: Power4.easeOut,
+						onComplete: function() {
+							pixelWrapper.querySelectorAll(".pixels-wrapper").forEach(pixels => {
+								pixels.remove();
+							});
+						}
+					});
+				});
+
+				gsap.set($(".hero-title.caption-timeline span"), {yPercent:100, opacity:0});
+				gsap.to($("#hero-caption .caption-timeline.hero-title span"), {duration: 0.5, yPercent: 0, opacity:1, stagger:0.05, delay:0.1, ease:Power3.easeOut});
+
+				shuffleSubtitle(0.4);
+
+				gsap.to($(".hero-footer-left, .hero-footer-right"), {duration: 0.7, y:0, opacity:1, delay:0.3, ease:Power3.easeOut, onComplete: function() {
+					$("#hero-footer.has-border").addClass("visible");
+				}});
+
+				gsap.to($("#main-page-content, #page-nav"), {duration: 0.8, y: 0, opacity:1, delay:0.3, ease:Power3.easeOut, onComplete: function() {
+					gsap.set($("#main-page-content"), { clearProps: "y" });
+					gsap.set($(".page-nav-caption .caption-timeline span"), { yPercent:0});
+				}});
+
 			} //End Hero Image and Caption Animations
 
 		} else {

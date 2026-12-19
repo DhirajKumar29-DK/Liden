@@ -14,15 +14,16 @@ export default function ContactPage() {
 
   useEffect(() => {
     // Initialize contact map if script is loaded
-    if (typeof window !== "undefined" && (window as any).ContactMap) {
+    const win = window as unknown as { ContactMap?: () => void };
+    if (typeof window !== "undefined" && win.ContactMap) {
       setTimeout(() => {
-        (window as any).ContactMap();
+        win.ContactMap?.();
       }, 300);
     }
   }, []);
 
   const handleCopyEmail = () => {
-    navigator.clipboard.writeText("work@nanotech.com");
+    navigator.clipboard.writeText("contact@liden.in");
     setCopied(true);
     setTimeout(() => setCopied(false), 2000);
   };
@@ -73,10 +74,10 @@ export default function ContactPage() {
           <div id="hero-caption" className="content-full-width parallax-scroll-caption text-align-center hero-full-caption">
             <div className="inner">
               <h1 className="hero-title caption-timeline generate-spans">
-                <span>Let’s Create</span> <span>Something Great</span>
+                <span>Contact</span> <span>Us</span>
               </h1>
               <div className="hero-subtitle caption-timeline onload-shuffle">
-                <span>Together, we can make a real difference</span>
+                <span>The Next Chapter Of Your Brand Starts Here.</span> <span>Say Hello!</span>
               </div>
             </div>
           </div>
@@ -95,8 +96,8 @@ export default function ContactPage() {
             </div>
             <div className="hero-footer-right">
               <div id="info-text">
-                <a href="mailto:office@nanotech.com" className="link">
-                  office@nanotech.com
+                <a href="mailto:contact@liden.in" className="link">
+                  contact@liden.in
                 </a>
               </div>
             </div>
@@ -127,7 +128,7 @@ export default function ContactPage() {
                             minHeight: "500px",
                             filter: "grayscale(100%) invert(92%) contrast(120%)",
                           }}
-                          src="https://maps.google.com/maps?q=35%20M%20Str%2C%20New%20York%2C%20USA&t=&z=14&ie=UTF8&iwloc=&output=embed"
+                          src="https://maps.google.com/maps?q=India&t=&z=5&ie=UTF8&iwloc=&output=embed"
                           allowFullScreen
                         ></iframe>
                       </div>
@@ -143,7 +144,7 @@ export default function ContactPage() {
 
               {/* Row - Contact Form */}
               <div className="content-row row_padding_top row_padding_bottom dark-section text-align-center" data-bgcolor="#0c0c0c">
-                <h2 className="has-shuffle">Let's Talk</h2>
+                <h2 className="has-shuffle">Let&apos;s Talk</h2>
                 <hr /><hr />
 
                 <div id="contact-formular">
@@ -261,8 +262,8 @@ export default function ContactPage() {
                     </div>
                     <div className="box-icon-content">
                       <h6 className="no-margins">
-                        <a href="mailto:office@nanotech.com" className="link">
-                          <span>office@nanotech.com</span>
+                        <a href="mailto:contact@liden.in" className="link">
+                          <span>contact@liden.in</span>
                         </a>
                       </h6>
                       <p>Email</p>
@@ -277,16 +278,9 @@ export default function ContactPage() {
                     </div>
                     <div className="box-icon-content">
                       <h6 className="no-margins">
-                        <a
-                          href="https://maps.google.com/?q=35+M+Str+New+York+USA"
-                          target="_blank"
-                          rel="noopener noreferrer"
-                          className="link"
-                        >
-                          35 M Str, New York, USA
-                        </a>
+                        <span>Remote Team, India</span>
                       </h6>
-                      <p>Address</p>
+                      <p>Location</p>
                     </div>
                   </div>
                 </div>
@@ -298,8 +292,8 @@ export default function ContactPage() {
                     </div>
                     <div className="box-icon-content">
                       <h6 className="no-margins">
-                        <a href="tel:004077635748901" className="link">
-                          0040 (7763) 574-8901
+                        <a href="tel:+919581933288" className="link">
+                          +91 95819 33288
                         </a>
                       </h6>
                       <p>Phone</p>
@@ -311,7 +305,7 @@ export default function ContactPage() {
 
               {/* Row - Copy Mail */}
               <div className="content-row full row_padding_top row_padding_bottom dark-section text-align-center" data-bgcolor="#0c0c0c">
-                <p className="bigger has-shuffle no-margins">Ready to work together? Apply Now!</p>
+                <p className="bigger has-shuffle no-margins">Ready to find your brand&apos;s new favourite people? Let&apos;s connect!</p>
                 <div
                   id="copy-email"
                   onClick={handleCopyEmail}
@@ -319,7 +313,7 @@ export default function ContactPage() {
                   data-hover-message="Copy Mail"
                   data-clicked-message="Copied"
                 >
-                  <span>{copied ? "Copied" : "work@nanotech.com"}</span>
+                  <span>{copied ? "Copied" : "contact@liden.in"}</span>
                 </div>
               </div>
               {/* /Row */}

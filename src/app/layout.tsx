@@ -17,26 +17,26 @@ export const viewport: Viewport = {
 export const metadata: Metadata = {
   metadataBase: new URL("https://liden.in"),
   title: {
-    default: "Nanotech Website - A Creative Portfolio Template",
-    template: "%s | Liden - Creative Portfolio Agency",
+    default: "Liden: Creative Digital Agency for Meaningful Brand Building",
+    template: "%s | Liden",
   },
-  description: "Liden is a premier creative design agency specializing in modern web design, motion graphics, interactive digital experiences, and web development.",
-  applicationName: "Liden Agency",
-  authors: [{ name: "Liden Team", url: "https://liden.in" }],
+  description: "Building brands powered by meaningful digital marketing. Liden is a creative digital agency for brand building, web design, content, social media, and wedding stationery.",
+  applicationName: "Liden",
+  authors: [{ name: "Liden", url: "https://liden.in" }],
   generator: "Next.js",
   keywords: [
-    "Creative Agency",
-    "Portfolio Template",
-    "Next.js Portfolio",
-    "Web Design",
-    "Motion Design",
     "Liden",
-    "Nanotech",
-    "Web Development",
-    "UX UI Design"
+    "Creative Digital Agency",
+    "Meaningful Brand Building",
+    "Digital Marketing Services",
+    "Website Design and Development",
+    "Brand Identity",
+    "Social Media Marketing",
+    "Digital Advertising",
+    "TheWeddingProjectByLiden"
   ],
-  creator: "Liden Agency",
-  publisher: "Liden Agency",
+  creator: "Liden",
+  publisher: "Liden",
   formatDetection: {
     email: false,
     address: false,
@@ -46,16 +46,16 @@ export const metadata: Metadata = {
     canonical: "/",
   },
   openGraph: {
-    title: "Nanotech Website - A Creative Portfolio Template",
-    description: "Liden is a premier creative design agency specializing in modern web design, motion graphics, interactive digital experiences, and web development.",
+    title: "Liden: Creative Digital Agency for Meaningful Brand Building",
+    description: "Building brands powered by meaningful digital marketing.",
     url: "https://liden.in",
     siteName: "Liden",
     images: [
       {
-        url: "/images/hero-bg.jpg",
-        width: 1200,
-        height: 630,
-        alt: "Liden Creative Portfolio Agency",
+        url: "/images/liden/home-about-liden.webp",
+        width: 2000,
+        height: 1333,
+        alt: "Liden: Creative Digital Agency for Meaningful Brand Building",
       },
     ],
     locale: "en_US",
@@ -63,10 +63,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Nanotech Website - A Creative Portfolio Template",
-    description: "Bringing brands to life through innovative web design and interactive digital experiences.",
-    images: ["/images/hero-bg.jpg"],
-    creator: "@lidenagency",
+    title: "Liden: Creative Digital Agency for Meaningful Brand Building",
+    description: "Building brands powered by meaningful digital marketing.",
+    images: ["/images/liden/home-about-liden.webp"],
   },
   robots: {
     index: true,
@@ -94,23 +93,17 @@ export default function RootLayout({
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "ProfessionalService",
-    name: "Liden Agency",
+    name: "Liden",
     url: "https://liden.in",
     logo: "https://liden.in/favicon.ico",
-    image: "https://liden.in/images/hero-bg.jpg",
-    description: "Premier creative design agency specializing in web development, motion design, and digital experiences.",
+    image: "https://liden.in/images/liden/home-about-liden.webp",
+    description: "Building brands powered by meaningful digital marketing.",
+    email: "contact@liden.in",
+    telephone: "+91 95819 33288",
     address: {
       "@type": "PostalAddress",
-      streetAddress: "35 M Str",
-      addressLocality: "New York",
-      addressCountry: "US",
+      addressCountry: "IN",
     },
-    telephone: "+1004077635748901",
-    sameAs: [
-      "https://twitter.com",
-      "https://facebook.com",
-      "https://instagram.com",
-    ],
   };
 
   return (

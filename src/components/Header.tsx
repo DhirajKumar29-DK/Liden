@@ -11,8 +11,8 @@ export default function Header() {
         {/* Logo */}
         <div id="clapat-logo" className="hide-ball">
           <Link className="ajax-link" data-type="page-transition" href="/">
-            <img className="black-logo" src="/images/logo.png" alt="ClaPat Logo" />
-            <img className="white-logo" src="/images/logo-white.png" alt="ClaPat Logo" />
+            <img className="black-logo" src="/images/logo.png" alt="Liden Logo" />
+            <img className="white-logo" src="/images/logo-white.png" alt="Liden Logo" />
           </Link>
         </div>
         {/* /Logo */}
@@ -24,45 +24,28 @@ export default function Header() {
               <li className="menu-timeline link">
                 <Link className="ajax-link" data-type="page-transition" href="/">
                   <div className="before-span">
-                    <span data-hover="Index">Index</span>
+                    <span data-hover="Home">Home</span>
                   </div>
                 </Link>
-              </li>
-              <li className="menu-timeline link">
-                <Link className="ajax-link" data-type="page-transition" href="/highlights">
-                  <div className="before-span">
-                    <span data-hover="Projects">Projects</span>
-                  </div>
-                </Link>
-                <ul>
-                  <li>
-                    <Link className="ajax-link" href="/highlights" data-type="page-transition">
-                      Highlights
-                    </Link>
-                  </li>
-                  <li>
-                    <Link className="ajax-link" href="/portfolio" data-type="page-transition">
-                      Portfolio
-                    </Link>
-                  </li>
-                  <li>
-                    <Link className="ajax-link" href="/playground" data-type="page-transition">
-                      Playground
-                    </Link>
-                  </li>
-                </ul>
               </li>
               <li className="menu-timeline link">
                 <Link className="ajax-link" data-type="page-transition" href="/about">
                   <div className="before-span">
-                    <span data-hover="Agency">Agency</span>
+                    <span data-hover="About Us">About Us</span>
                   </div>
                 </Link>
               </li>
               <li className="menu-timeline link">
-                <Link className="ajax-link" data-type="page-transition" href="/resources">
+                <Link className="ajax-link" data-type="page-transition" href="/services">
                   <div className="before-span">
-                    <span data-hover="Resources">Resources</span>
+                    <span data-hover="Services">Services</span>
+                  </div>
+                </Link>
+              </li>
+              <li className="menu-timeline link">
+                <Link className="ajax-link" data-type="page-transition" href="/blogs">
+                  <div className="before-span">
+                    <span data-hover="Blogs">Blogs</span>
                   </div>
                 </Link>
               </li>
@@ -82,7 +65,7 @@ export default function Header() {
               </div>
             </div>
             <div className="button-text sticky right">
-              <span data-hover="Let's Talk">Let's Talk</span>
+              <span data-hover="Let's Talk">Let&apos;s Talk</span>
             </div>
           </div>
         </Link>

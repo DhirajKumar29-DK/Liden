@@ -8,9 +8,9 @@ export default function Preloader() {
   return (
     <div className="preloader-wrap" data-centerline="Loading">
       <div id="text-container">
-        <div className="word">Brewing some cool things</div>
-        <div className="word">Hang tight, magic is happening</div>
-        <div className="word">Loading your adventure</div>
+        <div className="word">Optimising awesomeness. Almost there!</div>
+        <div className="word">Plotting something creatively brilliant.</div>
+        <div className="word">Your next favourite digital experience loading.</div>
       </div>
 
       <div className="spinning-plus"></div>

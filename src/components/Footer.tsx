@@ -92,9 +92,9 @@ export default function Footer() {
 
             <div className="footer-middle">
               <div className="copyright">
-                2024 ©{" "}
-                <a className="link" target="_blank" rel="noopener noreferrer" href="https://www.clapat.com/">
-                  ClaPat
+                2026 ©{" "}
+                <a className="link" href="https://liden.in">
+                  Liden
                 </a>
                 . All rights reserved.
               </div>
@@ -104,40 +104,19 @@ export default function Footer() {
               <div className="socials-icon">
                 <i className="fa-solid fa-share-nodes"></i>
               </div>
-              <div className="socials-text">Follow Us</div>
+              <div className="socials-text">Connect</div>
               <ul className="socials">
                 <li>
                   <span className="parallax-wrap">
-                    <a className="parallax-element" href="https://www.dribbble.com/clapat" target="_blank" rel="noopener noreferrer">
-                      Db
+                    <a className="parallax-element" href="mailto:contact@liden.in">
+                      Email
                     </a>
                   </span>
                 </li>
                 <li>
                   <span className="parallax-wrap">
-                    <a className="parallax-element" href="https://www.twitter.com/clapatdesign" target="_blank" rel="noopener noreferrer">
-                      Tx
-                    </a>
-                  </span>
-                </li>
-                <li>
-                  <span className="parallax-wrap">
-                    <a className="parallax-element" href="https://www.behance.com/clapat" target="_blank" rel="noopener noreferrer">
-                      Be
-                    </a>
-                  </span>
-                </li>
-                <li>
-                  <span className="parallax-wrap">
-                    <a className="parallax-element" href="https://www.facebook.com/clapat.ro" target="_blank" rel="noopener noreferrer">
-                      Fb
-                    </a>
-                  </span>
-                </li>
-                <li>
-                  <span className="parallax-wrap">
-                    <a className="parallax-element" href="https://www.instagram.com/clapat.themes/" target="_blank" rel="noopener noreferrer">
-                      In
+                    <a className="parallax-element" href="tel:+919581933288">
+                      Call
                     </a>
                   </span>
                 </li>

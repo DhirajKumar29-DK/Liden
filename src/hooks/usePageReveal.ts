@@ -25,6 +25,13 @@ export function usePageReveal() {
 
     if (!preloaderWrap) return;
 
+    const navEntries = typeof performance !== "undefined" ? performance.getEntriesByType("navigation") : [];
+    const navType = (navEntries[0] as PerformanceNavigationTiming | undefined)?.type;
+    if (navType === "back_forward") {
+      preloaderWrap.style.display = "none";
+      return;
+    }
+
     // 1:1 Matched timing parameters from https://liden.in/
     // Total Duration: 5.4s (5400 ms) | Step tick: 54ms per 1%
     if (spinningPlus) {

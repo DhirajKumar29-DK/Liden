@@ -1,38 +1,49 @@
 import Link from "next/link";
+import type { Metadata } from "next";
+
+export const metadata: Metadata = {
+  title: "About Us",
+  description: "Liden’s story began in 2020, as a dream shared among friends who believed that together, they could create something special.",
+};
 
 export default function AboutPage() {
   return (
     <>
       {/* Hero Section */}
-      <div id="hero">
+      <div id="hero" className="has-image autoscroll">
         <div id="hero-styles">
-          <div id="hero-caption" className="content-full-width parallax-scroll-caption text-align-center hero-full-caption">
+          <div id="hero-caption" className="content-full-width parallax-scroll-caption text-align-center">
             <div className="inner">
               <h1 className="hero-title caption-timeline generate-spans">
-                <span>Creative</span> <span>Design Agency</span>
+                <span>About</span> <span>Liden</span>
               </h1>
               <div className="hero-subtitle caption-timeline onload-shuffle">
-                <span>We are passionate about</span> <span>creating memorable experience</span>
+                <span>The work is only half the story.</span> <span>Come, meet the other half.</span>
               </div>
             </div>
-          </div>
-          <div id="hero-footer" className="has-border">
-            <div className="hero-footer-left">
-              <div className="button-wrap left scroll-down">
-                <div className="icon-wrap parallax-wrap">
-                  <div className="button-icon parallax-element">
-                    <i className="fa-solid fa-arrow-down"></i>
+            <div id="hero-footer" className="has-border">
+              <div className="hero-footer-left">
+                <div className="button-wrap left scroll-down">
+                  <div className="icon-wrap parallax-wrap">
+                    <div className="button-icon parallax-element">
+                      <i className="fa-solid fa-arrow-down"></i>
+                    </div>
+                  </div>
+                  <div className="button-text sticky left">
+                    <span data-hover="Scroll to Explore">Scroll to Explore</span>
                   </div>
                 </div>
-                <div className="button-text sticky left">
-                  <span data-hover="Scroll to Explore">Scroll to Explore</span>
-                </div>
+              </div>
+              <div className="hero-footer-right">
+                <div id="info-text">About Liden</div>
               </div>
             </div>
-            <div className="hero-footer-right">
-              <div id="info-text">Our Short Story</div>
-            </div>
           </div>
+        </div>
+      </div>
+      <div id="hero-image-wrapper" className="change-header-color hero-pixels-cover parallax-scroll-image">
+        <div id="hero-background-layer" className="parallax-scroll-image">
+          <div id="hero-bg-image" style={{ backgroundImage: "url(/images/liden/home-about-liden.webp)" }}></div>
         </div>
       </div>
       {/* /Hero Section */}
@@ -42,185 +53,117 @@ export default function AboutPage() {
         <div id="main-page-content">
           <div id="itemsWrapperLinks">
             <div id="itemsWrapper" className="webgl-fitthumbs fx-one">
-              {/* Row - Clipped Image & Video */}
-              <div className="content-row light-section" data-bgcolor="#ebebeb">
-                <div className="clipped-image-wrapper">
-                  <div className="clipped-image-pin">
-                    <div className="clipped-image">
-                      <img src="/images/about.jpg" alt="About Image" />
-                      <div className="content-video-wrapper">
-                        <video loop muted playsInline className="bgvid">
-                          <source src="/images/about.mp4" type="video/mp4" />
-                        </video>
+
+              {/* Row - About Liden (Pinned Left + Scrolling Story) */}
+              <div className="content-row full row_padding_top row_padding_bottom row_padding_left row_padding_right light-section" data-bgcolor="#ebebeb">
+                <div className="pinned-section">
+                  <div className="pinned-element left">
+                    <h2 className="has-shuffle">About Liden</h2>
+                    <p className="bigger">
+                      The work is only half the story. Come, meet the other half.
+                    </p>
+                    <hr />
+                    <div className="button-wrap right button-link has-animation">
+                      <div className="icon-wrap parallax-wrap">
+                        <div className="button-icon parallax-element">
+                          <i className="fa-solid fa-arrow-right"></i>
+                        </div>
                       </div>
-                      <div className="clipped-image-gradient"></div>
+                      <Link className="ajax-link" data-type="page-transition" href="/services">
+                        <div className="button-text sticky right">
+                          <span data-hover="Our Services">Our Services</span>
+                        </div>
+                      </Link>
                     </div>
                   </div>
-                  <div className="clipped-image-content">
-                    <hr /><hr /><hr /><hr /><hr /><hr /><hr /><hr /><hr /><hr /><hr />
+
+                  <div className="scrolling-element right">
+                    <p>
+                      Liden’s story began in 2020, as a dream shared among friends who believed that together, they could create something special. What began as a creative content marketing agency gradually unfolded into a full-fledged digital marketing agency.
+                    </p>
+                    <hr />
+                    <hr className="animated-line has-animation" />
+                    <hr />
+                    <p>
+                      By 2024, our journey lead us to unexpected chapters with #TheWeddingProjectByLiden, where we celebrated love stories through wedding stationery and social media. Over the years, much like our craft, the team too, has evolved in shape and spirit. Liden is now 30+ projects wise and powered by a fully remote team spread across India.
+                    </p>
+                    <hr />
+                    <hr className="animated-line has-animation" />
+                    <hr />
+                    <p>
+                      Why do clients choose us? Because we don’t just chase numbers. With a smaller, curated client roster, we say “no” when we need to, so that the brands we do say “yes” to get our best. We focus on giving brands a steady heartbeat; strategising, writing and designing in a way that makes people feel something, because ultimately, what resonates today is what’s remembered tomorrow!
+                    </p>
                   </div>
                 </div>
               </div>
               {/* /Row */}
 
-              {/* Row - Recognitions */}
-              <div className="content-row row_padding_top text-align-center light-section" data-bgcolor="#ebebeb">
-                <div className="pinned-lists-wrapper brick-mode" data-duration="5x">
-                  <p>Our Recognitions </p>
-                  <ul className="pinned-lists">
-                    <li>Over the past</li>
-                    <li>decades</li>
-                    <li>we have been</li>
-                    <li>honored to</li>
-                    <li>receive all these</li>
-                    <li>awards</li>
-                  </ul>
-                </div>
-              </div>
-              {/* /Row */}
-
-              {/* Row - Flex Lists (Awards) */}
+              {/* Row - Milestones Flex Lists */}
               <div className="content-row full row_padding_left row_padding_right row_padding_bottom text-align-center light-section" data-bgcolor="#ebebeb">
-                <hr />
                 <ul className="flex-lists-wrapper">
                   <li className="flex-list link has-animation">
-                    <span className="flex-list-left">Awwwards</span>
-                    <span className="flex-list-center">Developer Award, Site of the Day, Honorable Mention</span>
-                    <span className="flex-list-right">x08 Awards</span>
+                    <span className="flex-list-left">2020</span>
+                    <span className="flex-list-center">Creative Content Marketing Agency to Full-Fledged Digital Marketing Agency</span>
+                    <span className="flex-list-right">Story Began</span>
                   </li>
                   <li className="flex-list link has-animation">
-                    <span className="flex-list-left">CSS Design Awards</span>
-                    <span className="flex-list-center">Website of the Day, Special Kudos</span>
-                    <span className="flex-list-right">x06 Awards</span>
+                    <span className="flex-list-left">2024</span>
+                    <span className="flex-list-center">#TheWeddingProjectByLiden — Wedding Stationery &amp; Social Media</span>
+                    <span className="flex-list-right">Milestone</span>
                   </li>
                   <li className="flex-list link has-animation">
-                    <span className="flex-list-left">Behance</span>
-                    <span className="flex-list-center">Featured UX/UI and XD Design</span>
-                    <span className="flex-list-right">x04 Awards</span>
-                  </li>
-                  <li className="flex-list link has-animation">
-                    <span className="flex-list-left">CSS Light</span>
-                    <span className="flex-list-center">Featured Website, Featured Design</span>
-                    <span className="flex-list-right">x12 Awards</span>
-                  </li>
-                  <li className="flex-list link has-animation">
-                    <span className="flex-list-left">FWA Awards</span>
-                    <span className="flex-list-center">FWA of the day, FWA of the month</span>
-                    <span className="flex-list-right">x04 Awards</span>
-                  </li>
-                  <li className="flex-list link has-animation">
-                    <span className="flex-list-left">One Page Love</span>
-                    <span className="flex-list-center">Site of the Day</span>
-                    <span className="flex-list-right">x10 Awards</span>
-                  </li>
-                  <li className="flex-list link has-animation">
-                    <span className="flex-list-left">SiteInspire</span>
-                    <span className="flex-list-center">Featured Website</span>
-                    <span className="flex-list-right">x08 Awards</span>
-                  </li>
-                  <li className="flex-list link has-animation">
-                    <span className="flex-list-left">CSS Winner</span>
-                    <span className="flex-list-center">Site of the Day, Special Mention</span>
-                    <span className="flex-list-right">x12 Awards</span>
+                    <span className="flex-list-left">30+ Projects</span>
+                    <span className="flex-list-center">Powered by a fully remote team spread across India</span>
+                    <span className="flex-list-right">Across India</span>
                   </li>
                 </ul>
-                <hr className="destroy" />
               </div>
               {/* /Row */}
 
-              {/* Row - Services */}
-              <div className="content-row full row_padding_left row_padding_right row_padding_bottom text-align-center light-section" data-bgcolor="#ebebeb">
-                <div className="pinned-lists-wrapper zipper-mode" data-duration="3x">
-                  <p>You need it? We do it</p>
-                  <ul className="pinned-lists">
-                    <li>Branding</li>
-                    <li>Web Design</li>
-                    <li>Motion</li>
-                    <li>Development</li>
-                    <li>Marketing</li>
-                    <li>Apps</li>
-                  </ul>
+              {/* Row - What Does Liden Mean? (Dark Contrast Band) */}
+              <div className="content-row full row_padding_top row_padding_bottom row_padding_left row_padding_right dark-section" data-bgcolor="#0c0c0c">
+                <div className="one_third">
+                  <h2 className="has-shuffle">What Does Liden Mean?</h2>
+                </div>
+                <div className="two_third last">
+                  <blockquote className="has-shuffle" style={{ marginBottom: 0 }}>
+                    We often get asked, “What does Liden mean?” Liden comes from the Ao language, spoken by the Ao tribe of Nagaland. It refers to the path that begins at the gateway or entrance of a village. With one of our co-founders belonging to the Ao tribe, the name holds a special meaning for us. For us, Liden is about crossing that threshold; leaving the familiar behind and stepping into a world of possibilities and what comes next.
+                  </blockquote>
                 </div>
               </div>
               {/* /Row */}
 
-              {/* Row - Team Members */}
-              <div className="content-row full row_padding_left row_padding_right light-section" data-bgcolor="#ebebeb">
+              {/* Row - Core Team */}
+              <div className="content-row full row_padding_top row_padding_bottom row_padding_left row_padding_right light-section" data-bgcolor="#ebebeb">
                 <div className="team-wrapper-grid">
                   <div className="team-intro-grid">
-                    <h1 className="has-shuffle">Our Team</h1>
+                    <h1 className="has-shuffle">Core Team</h1>
                   </div>
 
                   <ul className="team-members-grid">
                     <li>
                       <div className="team-member-inner">
-                        <a data-centerline="Hello" target="_blank" rel="noopener noreferrer" href="https://www.twitter.com/clapatdesign">
+                        <Link className="ajax-link" data-centerline="Hello" data-type="page-transition" href="/contact">
                           <div className="team-member-image pixels-cover">
-                            <img alt="Team Member Image" src="/images/team1.jpg" />
-                          </div>
-                        </a>
-                        <div className="team-member-caption">
-                          <span>Olivia Smith</span> <span>Co-Founder</span>
-                        </div>
-                      </div>
-                    </li>
-                    <li>
-                      <div className="team-member-inner">
-                        <a data-centerline="Bonjour" target="_blank" rel="noopener noreferrer" href="https://www.twitter.com/clapatdesign">
-                          <div className="team-member-image pixels-cover">
-                            <img alt="Team Member Image" src="/images/team2.jpg" />
-                          </div>
-                        </a>
-                        <div className="team-member-caption">
-                          <span>Lucas Martin</span> <span>Co-Founder</span>
-                        </div>
-                      </div>
-                    </li>
-                    <li>
-                      <div className="team-member-inner">
-                        <a data-centerline="Hallo" target="_blank" rel="noopener noreferrer" href="https://www.twitter.com/clapatdesign">
-                          <div className="team-member-image pixels-cover">
-                            <img alt="Team Member Image" src="/images/team3.jpg" />
-                          </div>
-                        </a>
-                        <div className="team-member-caption">
-                          <span>Emma Müller</span> <span>Web Designer</span>
-                        </div>
-                      </div>
-                    </li>
-                    <li>
-                      <div className="team-member-inner">
-                        <a data-centerline="Salut" target="_blank" rel="noopener noreferrer" href="https://www.twitter.com/clapatdesign">
-                          <div className="team-member-image pixels-cover">
-                            <img alt="Team Member Image" src="/images/team4.jpg" />
-                          </div>
-                        </a>
-                        <div className="team-member-caption">
-                          <span>Andrei Popescu</span> <span>Web Developer</span>
-                        </div>
-                      </div>
-                    </li>
-                    <li>
-                      <div className="team-member-inner">
-                        <a data-centerline="Hola" target="_blank" rel="noopener noreferrer" href="https://www.twitter.com/clapatdesign">
-                          <div className="team-member-image pixels-cover">
-                            <img alt="Team Member Image" src="/images/team5.jpg" />
-                          </div>
-                        </a>
-                        <div className="team-member-caption">
-                          <span>Lucía García</span> <span>SEO Specialist</span>
-                        </div>
-                      </div>
-                    </li>
-                    <li>
-                      <div className="team-member-inner">
-                        <Link className="ajax-link" data-centerline="Apply" data-type="page-transition" href="/contact">
-                          <div className="team-member-image pixels-cover">
-                            <img alt="Team Member Image" src="/images/team6.jpg" />
+                            <img alt="T Takuangla Jamir" src="/images/team1.jpg" />
                           </div>
                         </Link>
                         <div className="team-member-caption">
-                          <span>Now Hiring</span> <span>Art Director</span>
+                          <span>T Takuangla Jamir</span>
+                          <span>Co-founder &amp; Managing Partner</span>
+                        </div>
+                      </div>
+                    </li>
+                    <li>
+                      <div className="team-member-inner">
+                        <Link className="ajax-link" data-centerline="Hello" data-type="page-transition" href="/contact">
+                          <div className="team-member-image pixels-cover">
+                            <img alt="Keerthana B" src="/images/team2.jpg" />
+                          </div>
+                        </Link>
+                        <div className="team-member-caption">
+                          <span>Keerthana B</span>
+                          <span>Co-founder &amp; Head of Content</span>
                         </div>
                       </div>
                     </li>
@@ -237,13 +180,13 @@ export default function AboutPage() {
           <div className="page-nav-wrap">
             <div className="page-nav-caption nav-full-caption content-full-width text-align-center">
               <div className="inner">
-                <Link className="next-ajax-link-page" data-type="page-transition" data-centerline="GO TO" href="/contact">
+                <Link className="next-ajax-link-page" data-type="page-transition" data-centerline="GO TO" href="/services">
                   <div className="next-hero-title caption-timeline">
-                    <span>Let’s Create</span> <span>Something Great</span>
+                    <span>Our</span> <span>Services</span>
                   </div>
                 </Link>
                 <div className="next-hero-subtitle caption-timeline">
-                  <span>Together, we can make a real difference</span>
+                  <span>Discover how we weave creative storytelling</span> <span>with data-driven performance!</span>
                 </div>
               </div>
             </div>

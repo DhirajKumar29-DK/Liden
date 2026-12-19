@@ -1,25 +1,17 @@
 import { MetadataRoute } from 'next';
+import { blogsData } from '@/data/blogs';
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = 'https://liden.in';
-  
+
   const routes = [
     '',
-    '/highlights',
-    '/portfolio',
-    '/playground',
     '/about',
+    '/services',
+    '/services/wedding-projects',
+    '/blogs',
+    ...blogsData.map((blog) => `/blogs/${blog.slug}`),
     '/contact',
-    '/resources',
-    '/project/bobs-specials',
-    '/project/this-is-willo',
-    '/project/the-infin',
-    '/project/the-invincibles',
-    '/project/provenance',
-    '/project/unbreak',
-    '/project/kouch-dominion',
-    '/project/vx-lab',
-    '/project/mimco-blue',
   ];
 
   return routes.map((route) => ({
